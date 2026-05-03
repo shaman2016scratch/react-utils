@@ -1,0 +1,14 @@
+{
+  "name": "@polzovatel_8787/jsx-utils",
+  "version": "0.0.1",
+  "description": "Npm library for interacting with the Blogs8787 api",
+  "main": "index.jsx",
+  "homepage": "https://github.com/shaman2016scratch/react-utils",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaman2016scratch/react-utils.git"
+  },
+  "author": "polzovatel_8787",
+  "license": "MIT",
+  "dependencies": {}
+}
